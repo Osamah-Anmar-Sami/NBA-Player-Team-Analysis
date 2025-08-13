@@ -14,8 +14,4 @@ Player-level stats & team summaries<br>
 Filterable Pivot Chart for easy exploration and analysis.<br>
 
 
-# 🚀 Next Steps (Planned Enhancements):
-Migrate data to PostgreSQL and Google BigQuery<br>
-Build dashboard in Power BI, Tableau, and Looker<br>
-Add Python scripts
 
