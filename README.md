@@ -79,27 +79,27 @@ Sections **1–5** reflect dynamic Player Performance views filtered by `Player 
 
 * **Player Defense Performance:** Compares season-by-season `Blocks`, `Steals`, `Rebounds Defensive`, `Rebounds Offensive`, and `Total Rebounds` across `2003–2004` through `2024–2025` (example: LeBron James).
 
-![Player Defense Performance](Screenshots/Player%20Defense%20Performance.jpg)
+![Player Defense Performance](./Screenshots/Player%20Defense%20Performance.jpg)
 
 * **Player Games Summary:** Tracks seasonal `Game Played`, `Points`, `Minutes Played`, `Win`, and `PlusMinusPoints` from `2003–2004` to `2024–2025` (example: LeBron James).
 
-![Player Games Summary](Screenshots/Player%20Games%20Summary.jpg)
+![Player Games Summary](./Screenshots/Player%20Games%20Summary.jpg)
 
 * **Player Mistakes And Discipline:** Displays seasonal `Fouls Personal` alongside `Turnover Ratio` trends across `2003–2004` through `2024–2025` (example: LeBron James).
 
-![Player Mistakes And Discipline](Screenshots/Player%20Mistakes%20And%20Discipline.jpg)
+![Player Mistakes And Discipline](./Screenshots/Player%20Mistakes%20And%20Discipline.jpg)
 
 * **Player Offensive Performance:** Visualizes scoring, shooting efficiency (`EffectiveFieldGoalPercentage`, `TrueShootingPercentage`), `Turnovers`, `Offensive Rating`, and `Fantasy Points` across seasons (example: LeBron James).
 
-![Player Offensive Performance](Screenshots/Player%20Offensive%20Performance.jpg)
+![Player Offensive Performance](./Screenshots/Player%20Offensive%20Performance.jpg)
 
 * **Player Performance Metrics:** Tracks seasonal `Efficiency`, `Double-Double`, and `Triple-Double` counts from `2003–2004` through `2024–2025` (example: LeBron James).
 
-![Player Performance Metrics](Screenshots/Player%20Performance%20Metrics.jpg)
+![Player Performance Metrics](./Screenshots/Player%20Performance%20Metrics.jpg)
 
 * **Player Play Making Performance:** Shows season-by-season `Assists`, `Assist To Turnover Ratio`, and `Assists Ratio` across `2003–2004` through `2024–2025` (example: LeBron James).
 
-![Player Play Making Performance](Screenshots/Player%20Play%20Making%20Performance%20.jpg)
+![Player Play Making Performance](./Screenshots/Player%20Play%20Making%20Performance%20.jpg)
 
 ---
 
