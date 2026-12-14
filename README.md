@@ -41,38 +41,48 @@ Views and Pivot Charts update dynamically based on the active slicers:
 
 ---
 
-## 📊 What You’ll Find & Key Metrics Tracked (Sections 1–6)
+## 📊 What You’ll Find & Key Metrics Tracked (7 Views: 6 Player + 1 Team)
 
-Sections **1–5** reflect dynamic Player Performance views filtered by `Player Name` and `Game Type` (example: **LeBron James**), while **Section 6** covers Team Performance (`TeamPerformance`) filtered by `Team Name` and `Game Type` (example: **76ers**).
+This section covers all **7 analytical views** (**6 Player views** filtered by `Player Name` + `Game Type`, and **1 Team view** filtered by `Team Name` + `Game Type`), including all tracked fields and key highlights from the workbook and screenshots.
 
-### 1. Player Game Summary (Example: LeBron James)
-* **Tracked Fields:** `GameID`, `GameDate`, `Month`, `Day Of Week`, `Year`, `Season`, `GameType`, `PlayerTeamName`, `OpponentTeamName`, `PlayerHome`, `PlayerWin`, `PlayerNumMinutes`, `PlayerPoints`, `PlayerPlusMinusPoints`
-* **Example Highlights (LeBron James View):** Peak `Points` of `2,999` (`2017–2018`) and `2,878` (`2005–2006`), peak `Minutes Played` of `4,034` (`2006–2007`) and `3,937` (`2010–2011`), and peak `Win` count of `77` (`2012–2013`) and `76` (`2008–2009`).
+### 1. Player Game Summary (Player View — Example: LeBron James)
+* **Active Slicers:** `Player Name` (`PlayerName`) and `Game Type` (`GameType` — `Regular Season` or `Playoffs`)
+* **Tracked Fields:** `PersonalID`, `PlayerName`, `GameID`, `GameDate`, `Month`, `Day Of Week`, `Year`, `Season`, `GameType`, `PlayerTeamName`, `PlayerTeamID`, `OpponentTeamName`, `OpponentTeamID`, `PlayerWin`, `PlayerHome`, `PlayerNumMinutes`, `PlayerPoints`, `PlayerPlusMinusPoints`
+* **Summary Metrics & Sample Highlights (LeBron James View across `2003–2004` to `2024–2025`):** Tracks `Game Played`, `Points`, `Minutes Played`, `Win`, and `PlusMinusPoints`—such as peak `Points` of `2,999` (`2017–2018`) and `2,878` (`2005–2006`), peak `Minutes Played` of `4,034` (`2006–2007`) and `3,937` (`2010–2011`), peak `Win` count of `77` (`2012–2013`) and `76` (`2008–2009`), and `PlusMinusPoints` values such as `10` (`2008–2009`) and `9` (`2015–2016`)[cite: 2, 3, 4, 16, 29]
 
-### 2. Player Offensive Performance (Example: LeBron James)
+### 2. Player Offensive Performance (Player View — Example: LeBron James)
+* **Active Slicers:** `Player Name` (`PlayerName`) and `Game Type` (`GameType` — `Regular Season` or `Playoffs`)
 * **Tracked Fields:** `PlayerPoints`, `Player2PointsMade`, `PlayerThreePointersMade`, `PlayerThreePointersAttempted`, `PlayerThreePointersPercentage`, `PlayerThreePointersMissed`, `PlayerFreeThrowsMade`, `PlayerFreeThrowsAttempted`, `PlayerFreeThrowsPercentage`, `PlayerMissedFreeThrows`, `PlayerFieldGoalsMade`, `PlayerFieldGoalsAttempted`, `PlayerFieldGoalsPercentage`, `PlayerFieldGoalsMissed`, `PlayerTurnovers`, `PlayerEffectiveFieldGoalPercentage`, `PlayerTrueShootingPercentage`, `PlayerFantasyPoints`, `PlayerOffensiveRating`
-* **Example Highlights (LeBron James View):** `Points` reaching `2,478` (`2005–2006`), `2,304` (`2008–2009`), and `2,258` (`2009–2010`), with `TrueShootingPercentage` reaching `0.65` in `2012–2013` and `2013–2014`.
+* **Summary Metrics & Sample Highlights (LeBron James View):** Tracks `Points`, `TwoPointsMade`, `ThreePointersMade`, `FreeThrowsMade`, `Turnovers`, `EffectiveFieldGoalPercentage`, `TrueShootingPercentage`, `Offensive Rating`, and `Fantasy Points`—such as `Points` reaching `2,478` (`2005–2006`), `2,304` (`2008–2009`), and `2,258` (`2009–2010`), `Offensive Rating` reaching `113.28` (`2012–2013`) and `110.42` (`2013–2014`), and `TrueShootingPercentage` reaching `0.65` in `2012–2013` and `2013–2014`[cite: 13, 14, 15, 16, 31]
 
-### 3. Player Playmaking (Example: LeBron James)
-* **Tracked Fields:** `PlayerAssists`, `PlayerAssistToTurnoverRatio`, `PlayerAssistsRatio`, `PlayerPossession`
-* **Example Highlights (LeBron James View):** Peak `Assists` of `945` (`2017–2018`) and `787` (`2016–2017`), with high `Assist To Turnover Ratio` values such as `3.57` (`2019–2020`) and `3.21` (`2009–2010`).
+### 3. Player Playmaking (Player View — Example: LeBron James)
+* **Active Slicers:** `Player Name` (`PlayerName`) and `Game Type` (`GameType` — `Regular Season` or `Playoffs`)
+* **Tracked Fields:** `PlayerAssists`, `PlayerAssistToTurnoverRatio`, `PlayerAssistsRatio`, `PlayerPossession`, `PlayerTurnovers`
+* **Summary Metrics & Sample Highlights (LeBron James View):** Tracks `Assists`, `Assist To Turnover Ratio`, and `Assists Ratio`—such as peak `Assists` of `945` (`2017–2018`) and `787` (`2016–2017`), `Assist To Turnover Ratio` values such as `3.57` (`2019–2020`) and `3.21` (`2009–2010`), and `Assists Ratio` reaching `42` (`2019–2020`) and `36` (`2023–2024`)[cite: 11, 12, 16, 33]
 
-### 4. Player Defense Performance (Example: LeBron James)
+### 4. Player Defense Performance (Player View — Example: LeBron James)
+* **Active Slicers:** `Player Name` (`PlayerName`) and `Game Type` (`GameType` — `Regular Season` or `Playoffs`)
 * **Tracked Fields:** `PlayerBlocks`, `PlayerSteals`, `PlayerReboundsDefensive`, `PlayerReboundsOffensive`, `PlayerReboundsTotal`
-* **Example Highlights (LeBron James View):** Peak `Total Rebounds` of `909` (`2017–2018`) and `803` (`2012–2013` and `2016–2017`), alongside `Steals` up to `177` (`2004–2005`) and `Blocks` up to `105` (`2008–2009`).
+* **Summary Metrics & Sample Highlights (LeBron James View):** Tracks `Blocks`, `Steals`, `Rebounds Defensive`, `Rebounds Offensive`, and `Total Rebounds`—such as peak `Total Rebounds` of `909` (`2017–2018`) and `803` (`2012–2013` and `2016–2017`), `Rebounds Defensive` reaching `781` (`2017–2018`), `Rebounds Offensive` reaching `153` (`2015–2016`) and `149` (`2007–2008`), `Steals` up to `177` (`2004–2005`), and `Blocks` up to `105` (`2008–2009`)[cite: 9, 10, 16, 28]
 
-### 5. Player Mistakes & Discipline (Example: LeBron James)
+### 5. Player Mistakes & Discipline (Player View — Example: LeBron James)
+* **Active Slicers:** `Player Name` (`PlayerName`) and `Game Type` (`GameType` — `Regular Season` or `Playoffs`)
 * **Tracked Fields:** `PlayerFoulsPersonal`, `PlayerTurnovers`, `PlayerTurnoverRatio`, `PlayerAssistToTurnoverRatio`
-* **Example Highlights (LeBron James View):** `Fouls Personal` ranging from `225` (`2005–2006`) and `219` (`2010–2011`) down to `80` (`2023–2024`), with `Turnover Ratio` values between `10.447` (`2008–2009`) and `15.830` (`2016–2017`).
+* **Summary Metrics & Sample Highlights (LeBron James View):** Tracks `Fouls Personal` and `Turnover Ratio` across seasons—such as `Fouls Personal` ranging from `225` (`2005–2006`) and `219` (`2010–2011`) down to `80` (`2023–2024`), and `Turnover Ratio` values between `10.447` (`2008–2009`) and `15.830` (`2016–2017`)[cite: 7, 8, 16, 30]
 
-### 6. Team Performance (Teams Only — Example: 76ers)
-* **Active Slicers:** `Home Team` (e.g., `76ers`, `Bobcats`, `Bucks`, `Bullets`, `Bulls`, `Cavaliers`, `Celtics`, `Clippers`) and `GameType` (`Playoffs`, `Regular Season`).
-* **Tracked Team Metrics (`TeamPerformance` View):**
-  * **Scoring & Shooting:** `Season`, `Score`, `TwoPointsMade`, `ThreePointersMade`, `FreeThrowsMade`
-  * **Playmaking, Defense & Rebounding:** `Assists`, `Blocks`, `Steals`, `ReboundsDefensive`, `ReboundsOffensive`, `ReboundsPercentage`, `FoulsPersonal`, `Turnovers`
-  * **Pace, Efficiency & Ratings:** `PACE`, `OffensiveEfficiency`, `DefensiveEfficiency`, `NetRating`, `TurnOverRatio`, `AssistsToTurnOverRatio`, `TrueShootingPercentag`, `EffectiveFieldGoalsPercentage`, `FreeThrowsRate`, `ThreePointsRate`, `OffensivReboundPercentage`, `DefensiveReboundPercentage`, `AssistsRatio`, `AssistsPercentage`, `StateImpact`, `PIE`
-* **Example Highlights (76ers View):** Across `1983–1984` (`Score`: `4532`, `Assists`: `1085`, `NetRating`: `5.18`, `PIE`: `0.55`) and `1984–1985` (`Score`: `4776`, `Assists`: `1110`, `NetRating`: `8.04`, `PIE`: `0.55`), with `NetRating` reaching `11.42` in `1989–1990` and `OffensiveEfficiency` reaching `119.38` in `1989–1990`
+### 6. Player Performance Metrics (Player View — Example: LeBron James)
+* **Active Slicers:** `Player Name` (`PlayerName`) and `Game Type` (`GameType` — `Regular Season` or `Playoffs`)
+* **Tracked Fields:** `PlayerEfficiency`, `PlayerDouble-Double`, `PlayerTriple-Double`, `PlayerPossession`, `PlayerAssistsRatio`, `PlayerTurnoverRatio`, `PlayerEffectiveFieldGoalPercentage`, `PlayerTrueShootingPercentage`, `PlayerFantasyPoints`, `PlayerOffensiveRating`
+* **Summary Metrics & Sample Highlights (LeBron James View):** Tracks `Efficiency`, `Double-Double`, and `Triple-Double` across `2003–2004` through `2024–2025`—such as peak `Double-Double` count of `67` (`2017–2018`) and `52` (`2016–2017`), peak `Triple-Double` count of `22` (`2017–2018`) and `16` (`2016–2017`), and `Efficiency` reaching `34` (`2017–2018`) and `33` (`2009–2010`)[cite: 5, 6, 16, 17, 32]
 
+### 7. Team Performance (Team View — Example: 76ers)
+* **Active Slicers:** `Team Name` (`Home Team`, e.g., `76ers`, `Bobcats`, `Bucks`, `Bullets`, `Bulls`, `Cavaliers`, `Celtics`, `Clippers`) and `GameType` (`Playoffs`, `Regular Season`)
+* **Tracked Fields (`TeamPerformance` View):**
+  * **Game & Team Context:** `GameID`, `GameDate`, `Month`, `Day Of Week`, `Year`, `Season`, `GameType`, `HomeTeamID`, `HomeTeamName`, `HomeTeamCity`, `AwayTeamID`, `AwayTeamCity`, `AwayTeamName`, `HomeTeamScore`, `AwayTeamScore`, `Winner`, `PointDifferential`, `HomeTeamNumMinutes`, `AwayTeamNumMinutes`, `HomeTeamPlusMinusPoints`, `OpponentPlusMinusPoints`
+  * **Scoring & Shooting:** `Score`, `TwoPointsMade`, `ThreePointersMade`, `FreeThrowsMade`, `HomeTeamFieldGoalsAttempted`, `HomeTeamFieldGoalsMade`, `HomeTeamMissedFieldGoals`, `HomeTeamFieldGoalsPercentage`, `HomeTeamThreePointersAttempted`, `HomeTeamThreePointersMade`, `HomeTeamMissedThreePointers`, `HomeTeamThreePointsPercentage`, `HomeTeamFreeThrowsAttempted`, `HomeTeamFreeThrowsMade`, `HomeTeamMissedFreeThrows`, `HomeTeamFreeThrowsPercentage`, `AwayTeamFieldGoalsAttempted`, `AwayTeamFieldGoalsMade`, `AwayTeamMissedFieldGoals`, `AwayTeamFieldGoalsPercentage`, `AwayTeamThreePointsAttempted`, `AwayTeamThreePointsMade`, `AwayTeamMissedThreePointers`, `AwayTeamThreePointsPercentage`, `AwayTeamFreeThrowsAttempted`, `HomeTeamFreeThrowsMade`, `AwayTeamFreeThrowsMade`, `AwayTeamMissedFreeThrows`, `AwayTeamFreeThrowsPercentage`, `AwayTeam2PointMade`
+  * **Playmaking, Defense, Rebounding & Discipline:** `Assists`, `AwayTeamAssists`, `Blocks`, `AwayTeamBlocks`, `Steals`, `AwayTeamSteals`, `ReboundsDefensive`, `ReboundsOffensive`, `ReboundsTotal`, `AwayTeamReboundsDefensive`, `AwayTeamReboundsOffensive`, `AwayTeamReboundsTotal`, `ReboundsPercentage`, `AwayTeamReboundsPercentage`, `FoulsPersonal`, `AwayTeamFoulsPersonal`, `Turnovers`, `AwayTeamTurnovers`
+  * **Pace, Efficiency & Ratings:** `HomeTeamPossessions`, `AwayTeamPossessions`, `PACE`, `AwayTeamPace`, `OffensiveEfficiency`, `DefensiveEfficiency`, `HomeTeamOffensiveEfficiency`, `AwayTeamOffensiveEfficiency`, `HomeTeamDefensiveEfficiency`, `AwayTeamDefensiveEfficiency`, `NetRating`, `HomeTeamNetRating`, `AwayTeamNetRating`, `TurnOverRatio`, `HomeTeamTurnOverRatio`, `AwayTeamTurnOverRatio`, `AssistsToTurnOverRatio`, `HomeTeamAssistsToTurnOverRatio`, `AwayTeamAssistsToTurnOverRatio`, `TrueShootingPercentag`, `HomeTeamTrueShootingPercentag`, `AwayTeamTrueShootingPercentage`, `EffectiveFieldGoalsPercentage`, `HomeTeamEffectiveFieldGoalsPercentage`, `AwayTeamEffectiveFieldGoalsPercentage`, `FreeThrowsRate`, `HomeTeamFreeThrowsRate`, `AwayTeamFreeThrowsRate`, `ThreePointsRate`, `HomeTeamThreePointsRate`, `AwayTeamThreePointsRate`, `OffensivReboundPercentage`, `HomeTeamOffensivReboundPercentage`, `AwayTeamOffensivReboundPercentage`, `DefensiveReboundPercentage`, `HomeTeamDefensiveReboundPercentage`, `AwayTeamDefensiveReboundPercentage`, `AssistsRatio`, `HomeTeamAssistsRatio`, `AwayTeamAssistsRatio`, `AssistsPercentage`, `HomeTeamAssistsPercentage`, `AwayTeamAssistsPercentage`, `StateImpact`, `HomeTeamStateImpact`, `AwayTeamStateImpact`, `PIE`, `HomeTeamPIE`, `AwayTeamPIE`
+* **Summary Metrics & Sample Highlights (76ers View):** Across `1983–1984` (`Score`: `4532`, `Assists`: `1085`, `NetRating`: `5.18`, `PIE`: `0.55`) and `1984–1985` (`Score`: `4776`, `Assists`: `1110`, `NetRating`: `8.04`, `PIE`: `0.55`), with `NetRating` reaching `11.42` in `1989–1990` and `OffensiveEfficiency` reaching `119.38` in `1989–1990`[cite: 21, 22, 23, 24, 25, 26, 27]
 ---
 
 ## 🖼️ Screenshots
