@@ -5,6 +5,11 @@ This project analyzes NBA player and team performance using Excel tables, Pivot 
 
 ---
 
+## Data Source
+- **Kaggle Dataset**: [Historical NBA Data and Player Box Scores](https://www.kaggle.com/datasets/eoinamoore/historical-nba-data-and-player-box-scores)
+
+---
+
 ## 📑 Workbook Structure & Worksheets
 
 The workbook (`NBA Data`) is organized into dedicated data, summary, and chart tabs:
