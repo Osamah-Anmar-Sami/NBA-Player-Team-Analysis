@@ -1,6 +1,6 @@
 # NBA Player & Team Performance Analysis
 
-[![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-Interactive%20Workbook-217346?logo=microsoftexcel&logoColor=white)](https://drive.google.com/drive/folders/188X5W5k87QVFX8BhgHvsm1nvyG_W9n0J?usp=drive_link)
+[![Microsoft Excel](https://img.shields.io/badge/Microsoft%20Excel-%20Workbook-217346?logo=microsoftexcel&logoColor=white)](https://drive.google.com/drive/folders/188X5W5k87QVFX8BhgHvsm1nvyG_W9n0J?usp=drive_link)
 
 ## 1. Project Overview
 
